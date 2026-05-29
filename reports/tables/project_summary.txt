@@ -1,0 +1,6 @@
+Selected demand model: Random Forest with SMAPE 25.60%.
+Top pricing opportunities:
+- Carretera: recommend 18.36 vs current median 15.96, expected profit uplift 102.07%.
+- Paseo: recommend 48.28 vs current median 41.98, expected profit uplift 75.79%.
+- Velo: recommend 31.46 vs current median 27.36, expected profit uplift 74.73%.
+Recommendations are constrained to observed product-level price ranges and a ±15% price-change guardrail.
